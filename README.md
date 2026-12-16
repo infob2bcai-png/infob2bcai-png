@@ -2,32 +2,36 @@
 
 **JavaScript developer · Product Lead & Software Architect at Prometei**
 
-I build web applications for service businesses. I like working on the details that make a form easy to finish, from showing available appointment times to turning a property search into a viewing request.
+I build multilingual web applications for real estate, residential design and service businesses. Since January 2026, I've led product development and software architecture at Prometei. I’m available for remote web development and interior design projects worldwide.
 
-[Explore my portfolio](https://infob2bcai-png.github.io/prometei-portfolio/en/) · [Browse the source](https://github.com/infob2bcai-png/prometei-portfolio) · [Try Solar Year](https://solar-year.pages.dev/app/)
+[Explore my portfolio](https://infob2bcai-png.github.io/prometei-portfolio/en/) · [Sites and presentations](https://infob2bcai-png.github.io/prometei-portfolio/en/#work) · [Source code](https://github.com/infob2bcai-png/prometei-portfolio)
 
-## Prometei
+## Prometei Design Studio
 
-Since January 2026, I've led product development and software architecture at Prometei. These five interactive demos show how I use shared code to build different customer experiences. Each one works in English and Russian with sample data.
+[![Kitchen and living room in the C0 house]( https://raw.githubusercontent.com/infob2bcai-png/prometei-portfolio/main/src/assets/work/studio-kitchen.jpg )](https://prometeidesign.pages.dev/?lang=en)
 
-[<img src="https://github.com/infob2bcai-png/prometei-portfolio/raw/main/docs/healthcare.jpg" width="49%" alt="Clinic booking demo">](https://infob2bcai-png.github.io/prometei-portfolio/en/healthcare/) [<img src="https://github.com/infob2bcai-png/prometei-portfolio/raw/main/docs/real-estate.jpg" width="49%" alt="Property search demo">](https://infob2bcai-png.github.io/prometei-portfolio/en/real-estate/)
+A client working remotely needs to understand both the layout and the feel of a space. Our studio brings floor plans, technical drawings and interior views together around the same house. Visitors can choose from **14 languages**, switch between square metres and square feet, and estimate design fees in different currencies.
 
-| Web application | What you can try |
+[Open the studio](https://prometeidesign.pages.dev/?lang=en) · [Explore the C0 house](https://prometeidesign.pages.dev/?lang=en#project) · [View the main floor plan](https://prometeidesign.pages.dev/c0-smart-home/floor-1.svg)
+
+| [C0 drawings and 3D model](https://garage-calc-v10.pages.dev/#model-3d) | [Real estate search demo](https://infob2bcai-png.github.io/prometei-portfolio/en/real-estate/) |
 | --- | --- |
-| [Project brief builder](https://infob2bcai-png.github.io/prometei-portfolio/en/b2b/) | Choose a project scope and export a structured brief as JSON. |
-| [Design studio](https://infob2bcai-png.github.io/prometei-portfolio/en/design/) | Compare three visual approaches to one brief and save your choice. |
-| [Clinic appointments](https://infob2bcai-png.github.io/prometei-portfolio/en/healthcare/) | Choose a specialty and specialist, then preview an available time. |
-| [Salon bookings](https://infob2bcai-png.github.io/prometei-portfolio/en/beauty/) | Select a service, compare times and change the display currency. |
-| [Property search](https://infob2bcai-png.github.io/prometei-portfolio/en/real-estate/) | Filter listings by property type and budget, then prepare a viewing request. |
+| [<img src="https://raw.githubusercontent.com/infob2bcai-png/prometei-portfolio/main/src/assets/work/en-garage.jpg" width="420" alt="Construction calculator with drawings">](https://garage-calc-v10.pages.dev/#model-3d) | [<img src="https://raw.githubusercontent.com/infob2bcai-png/prometei-portfolio/main/docs/real-estate.jpg" width="420" alt="Property search">](https://infob2bcai-png.github.io/prometei-portfolio/en/real-estate/) |
+| Explore the structure, drawings and calculation tools. | Filter sample properties and export a viewing request. |
 
-## Solar Year
+## Websites and interactive presentations
 
-[Open the calendar](https://solar-year.pages.dev/app/) · [View the code](https://github.com/infob2bcai-png/solar-year)
+I use different visual styles to explain the same idea to different audiences. The WebIUS and GeoRazum projects below are collaboration proposals.
 
-A personal calendar for the web and Android that brings daylight, weather, wind and daily notes into one view.
+[<img src="https://raw.githubusercontent.com/infob2bcai-png/prometei-portfolio/main/src/assets/work/en-webius-motion-lab.jpg" width="49%" alt="Three storytelling approaches">](https://webius-motion-lab.pages.dev/en/index.html) [<img src="https://raw.githubusercontent.com/infob2bcai-png/prometei-portfolio/main/src/assets/work/en-webius-uipro-prometei.jpg" width="49%" alt="Dark presentation with map">](https://webius-uipro-prometei.pages.dev/en/index.html)
 
-## How I work
+- **WebIUS** — compare the [motion studies](https://webius-motion-lab.pages.dev/en/index.html), [executive presentation](https://webius-uipro-prometei.pages.dev/en/index.html), [product walkthrough](https://webius-dsgn-prometei.pages.dev/en/index.html), [campaign page](https://webius-dsgn-lnd.pages.dev/) and [integration guide](https://webius-prometei.pages.dev/en/index.html).
+- **[GeoRazum](https://georazum-prometei.pages.dev/)** — a map-based proposal for exploring land and property decisions.
+- **[Solar Year](https://solar-year.pages.dev/)** — an illustrated introduction to a personal calendar for web and Android. [Try the app](https://solar-year.pages.dev/app/) or [read the code](https://github.com/infob2bcai-png/solar-year).
+- **[SlotDock](https://slotdock-platform.pages.dev/)** — a technical guide to a business platform, with process maps and a module catalog.
 
-I start with the steps a customer takes, then build a working prototype and test it at desktop and mobile widths. I use **JavaScript, HTML and CSS** for the interface, **Python** to generate static pages and **Playwright** to check the main user flows.
+## Development work
 
-I'm interested in freelance projects involving booking interfaces, interactive catalogs and custom forms.
+I use **JavaScript, HTML and CSS** for browser interfaces, **Python** to generate static pages and **Playwright** to test desktop and mobile workflows.
+
+Try the bilingual [project brief builder](https://infob2bcai-png.github.io/prometei-portfolio/en/b2b/), [web design comparison](https://infob2bcai-png.github.io/prometei-portfolio/en/design/), [clinic appointment demo](https://infob2bcai-png.github.io/prometei-portfolio/en/healthcare/) and [salon booking demo](https://infob2bcai-png.github.io/prometei-portfolio/en/beauty/). Each runs in your browser with sample data.
